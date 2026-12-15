@@ -1,26 +1,301 @@
 <!doctype html>
-<html lang="en" class="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>A. Aires - Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-DothossT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Cee0Ce2F.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YR51KQEVQH"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  
-    gtag('config', 'G-YR51KQEVQH');
-  </script>
-  </head>
-  <body class="bg-background-light dark:bg-background-dark font-display text-white antialiased">
-    <div id="root"></div>
-  </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Arthur Aires — Bug bounty hunter and security researcher</title>
+<meta name="description" content="Arthur Aires is a Brazilian security researcher and bug bounty hunter with over seven years of experience: 1000+ paid and accepted vulnerability reports, eight HackerOne Live Hacking Event invitations, ranked #1 in Brazil and top 30 all time.">
+<link rel="canonical" href="https://arthurair.es/">
+<meta name="author" content="Arthur Aires">
+<meta name="theme-color" content="#0a0c0f">
+
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://arthurair.es/">
+<meta property="og:site_name" content="Arthur Aires">
+<meta property="og:title" content="Arthur Aires — Bug bounty hunter and security researcher">
+<meta property="og:description" content="1000+ paid and accepted vulnerability reports. Eight HackerOne Live Hacking Event invitations. Ranked #1 in Brazil, top 30 all time.">
+<meta property="og:image" content="https://arthurair.es/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arthur Aires — bug bounty hunter and security researcher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@arthurair_es">
+<meta name="twitter:creator" content="@arthurair_es">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/logo192.png">
+<link rel="manifest" href="/manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="/assets/images/photos/photo-001.webp" fetchpriority="high">
+<link rel="stylesheet" href="/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Arthur Aires",
+  "url": "https://arthurair.es/",
+  "image": "https://arthurair.es/assets/og.jpg",
+  "email": "mailto:me@arthurair.es",
+  "jobTitle": "Bug bounty hunter and security researcher",
+  "nationality": "Brazilian",
+  "description": "Brazilian security researcher and bug bounty hunter with over seven years of experience, 1000+ paid and accepted vulnerability reports and eight HackerOne Live Hacking Event invitations.",
+  "knowsAbout": ["Penetration testing","Bug bounty","Web application security","Vulnerability research","Red teaming","Offensive security","Security team management"],
+  "worksFor": { "@type": "Organization", "name": "Elytron Security S.A" },
+  "sameAs": [
+    "https://hackerone.com/arthuraires",
+    "https://github.com/arthur4ires",
+    "https://www.linkedin.com/in/arthur-aires-93388211b/",
+    "https://x.com/arthurair_es"
+  ]
+}
+</script>
+</head>
+
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<!-- ============================ NAV ============================ -->
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="nav__brand" href="#top">
+      <span class="nav__mark" aria-hidden="true">AA</span>
+      <span class="nav__name">Arthur Aires</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#about"   data-i18n="nav.about">About</a>
+      <a href="#work"    data-i18n="nav.work">Work</a>
+      <a href="#career"  data-i18n="nav.career">Career</a>
+      <a href="#talks"   data-i18n="nav.talks">Talks</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language">
+      <span class="lang__on">EN</span><span class="lang__sep">/</span><span class="lang__off">PT</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================ HERO ============================ -->
+<section class="hero">
+  <div class="hero__stage" id="heroStage" aria-hidden="true">
+    <div class="hero__frame is-on" style="background-image:url(/assets/images/photos/photo-001.webp)"></div>
+  </div>
+  <div class="hero__wash" aria-hidden="true"></div>
+
+  <div class="hero__in">
+    <p class="hero__role" data-i18n="hero.role">Bug bounty hunter &amp; security researcher</p>
+    <h1 class="hero__name">Arthur&nbsp;Aires</h1>
+    <p class="hero__tagline" data-i18n="hero.tagline">Over a thousand paid and accepted vulnerability reports. Eight HackerOne Live Hacking Event invitations. Ranked&nbsp;#1 in Brazil.</p>
+    <div class="hero__cta">
+      <a class="btn btn--solid" href="#work"    data-i18n="hero.cta1">See the record</a>
+      <a class="btn btn--ghost" href="#contact" data-i18n="hero.cta2">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ STATS ============================ -->
+<section class="stats" aria-label="Track record">
+  <div class="wrap stats__grid">
+    <article class="stat">
+      <p class="stat__n" data-i18n="stats.vulns.n">1000+</p>
+      <h2 class="stat__t" data-i18n="stats.vulns.t">Vulnerabilities reported</h2>
+      <p class="stat__d" data-i18n="stats.vulns.d">Paid and accepted: RCE, SSTI, SSRF, SQL injection, LFI and personal data leakage across global programs.</p>
+    </article>
+    <article class="stat">
+      <p class="stat__n" data-i18n="stats.lhe.n">8×</p>
+      <h2 class="stat__t" data-i18n="stats.lhe.t">Live Hacking Event invitations</h2>
+      <p class="stat__d" data-i18n="stats.lhe.d">H1-512, H1-702-2022, H1-3493, H1-702-2023, H1-702-2024, H1-468, H1-030 and H1-045.</p>
+    </article>
+    <article class="stat">
+      <p class="stat__n" data-i18n="stats.br.n">#1</p>
+      <h2 class="stat__t" data-i18n="stats.br.t">Ranked in Brazil</h2>
+      <p class="stat__d" data-i18n="stats.br.d">Top-ranked Brazilian hacker on HackerOne, a position held through 2025.</p>
+    </article>
+    <article class="stat">
+      <p class="stat__n" data-i18n="stats.global.n">Top 30</p>
+      <h2 class="stat__t" data-i18n="stats.global.t">All time</h2>
+      <p class="stat__d"><a class="stat__link" id="lb-link" href="#" target="_blank" rel="noopener noreferrer" data-i18n="stats.global.d">HackerOne all-time reputation leaderboard</a></p>
+    </article>
+  </div>
+</section>
+
+<!-- ============================ ABOUT ============================ -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <p class="kicker"><span class="kicker__n">01</span><span data-i18n="about.kicker">About</span></p>
+    <h2 class="sec__h" data-i18n="about.h">Breaking applications became a job before it became a career.</h2>
+    <div class="prose">
+      <p data-i18n="about.p1">I'm Arthur Aires, a Brazilian security researcher, <span data-age>26</span> years old, with over seven years of professional experience and recognition well beyond Brazil. Self-taught since my early teens, I spent countless hours studying, testing and breaking applications — and that is what built the whole career.</p>
+      <p data-i18n="about.p2">I work in penetration testing, vulnerability assessment, client-side and server-side security, Red Team operations and security team management. My work spans very different industries and technologies, always hunting for high-impact findings in complex environments.</p>
+      <p data-i18n="about.p3">HackerOne has invited me eight times to its Live Hacking Events — H1-512, H1-702-2022, H1-3493, H1-702-2023, H1-702-2024, H1-468, H1-030 and H1-045 — for programs such as PayPal, AWS, Amazon, Zoom, Epic Games and TikTok. That invitation only goes out to people at the top of the global bug bounty community.</p>
+      <p class="prose__sign" data-i18n="about.p4">Or, in short: Brazilian security researcher :)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ WORK ============================ -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <p class="kicker"><span class="kicker__n">02</span><span data-i18n="work.kicker">Work</span></p>
+    <h2 class="sec__h" data-i18n="work.h">What I go looking for.</h2>
+
+    <div class="tags">
+      <div class="tags__col">
+        <h3 class="tags__h" data-i18n="work.c1">Injection &amp; execution</h3>
+        <ul class="tags__list">
+          <li>RCE</li>
+          <li>SQL injection</li>
+          <li>SSTI</li>
+          <li data-i18n="work.t.cmd">Command injection</li>
+          <li>XXE</li>
+          <li data-i18n="work.t.deser">Insecure deserialization</li>
+        </ul>
+      </div>
+      <div class="tags__col">
+        <h3 class="tags__h" data-i18n="work.c2">Server-side &amp; protocol</h3>
+        <ul class="tags__list">
+          <li>SSRF</li>
+          <li>HTTP request smuggling</li>
+          <li>LFI / path traversal</li>
+          <li data-i18n="work.t.cache">Web cache poisoning</li>
+          <li data-i18n="work.t.host">Host header injection</li>
+          <li>Open redirect</li>
+        </ul>
+      </div>
+      <div class="tags__col">
+        <h3 class="tags__h" data-i18n="work.c3">Access control &amp; identity</h3>
+        <ul class="tags__list">
+          <li data-i18n="work.t.bac">Broken access control</li>
+          <li>IDOR / BOLA</li>
+          <li data-i18n="work.t.auth">Authentication bypass</li>
+          <li data-i18n="work.t.privesc">Privilege escalation</li>
+          <li data-i18n="work.t.oauth">OAuth &amp; SSO flaws</li>
+          <li data-i18n="work.t.jwt">JWT flaws</li>
+          <li data-i18n="work.t.logic">Business logic</li>
+        </ul>
+      </div>
+      <div class="tags__col">
+        <h3 class="tags__h" data-i18n="work.c4">Client-side</h3>
+        <ul class="tags__list">
+          <li>XSS (stored, reflected, DOM)</li>
+          <li>CSRF</li>
+          <li>Prototype pollution</li>
+          <li data-i18n="work.t.cors">CORS misconfiguration</li>
+          <li>Clickjacking</li>
+          <li>postMessage abuse</li>
+        </ul>
+      </div>
+      <div class="tags__col">
+        <h3 class="tags__h" data-i18n="work.c5">Data exposure</h3>
+        <ul class="tags__list">
+          <li data-i18n="work.t.pii">PII leakage</li>
+          <li data-i18n="work.t.secrets">Secrets in source code</li>
+          <li data-i18n="work.t.info">Information disclosure</li>
+          <li>Subdomain takeover</li>
+        </ul>
+      </div>
+      <div class="tags__col">
+        <h3 class="tags__h" data-i18n="work.c6">Tooling</h3>
+        <ul class="tags__list">
+          <li>Python</li>
+          <li>Burp Suite</li>
+          <li data-i18n="work.t.review">Source code review</li>
+          <li data-i18n="work.t.android">Android security</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  </section>
+
+<!-- ============================ CAREER ============================ -->
+<section class="sec" id="career">
+  <div class="wrap">
+    <p class="kicker"><span class="kicker__n">03</span><span data-i18n="career.kicker">Career</span></p>
+    <h2 class="sec__h" data-i18n="career.h">Where I work.</h2>
+    <ol class="road">
+      <li class="road__i is-now">
+        <p class="road__when"><span data-i18n="career.p1">November 2021 — present</span><span class="road__now" data-i18n="career.now">Current</span></p>
+        <h3 class="road__role" data-i18n="career.r1">Cyber Security Technical Lead</h3>
+        <p class="road__co">Elytron Security S.A</p>
+        <p class="road__d" data-i18n="career.d1">I lead and manage a team of cybersecurity engineers: setting tasks, assigning ownership and making sure delivery lands on time and on budget.</p>
+      </li>
+      <li class="road__i">
+        <p class="road__when"><span data-i18n="career.p2">March 2025 — present</span></p>
+        <h3 class="road__role" data-i18n="career.r2">Freelance</h3>
+        <p class="road__co">Synack Red Team</p>
+        <p class="road__d" data-i18n="career.d2">Security assessments and penetration testing on web applications. Finding critical vulnerabilities and writing up how to fix them.</p>
+      </li>
+      <li class="road__i">
+        <p class="road__when"><span data-i18n="career.p3">February 2021 — present</span></p>
+        <h3 class="road__role" data-i18n="career.r3">DevSec</h3>
+        <p class="road__co">Estuda.com</p>
+        <p class="road__d" data-i18n="career.d3">Security-driven development and vulnerability research, keeping the platform safe and watching for emerging threats.</p>
+      </li>
+      <li class="road__i">
+        <p class="road__when"><span data-i18n="career.p4">November 2020 — present</span></p>
+        <h3 class="road__role" data-i18n="career.r4">Hacker Advisory Board, pentest team lead and bug hunter</h3>
+        <p class="road__co">HackerOne</p>
+        <p class="road__d" data-i18n="career.d4">Penetration testing for clients whose security programs are already mature, where finding and exploiting a flaw takes real technical depth.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ CERTS ============================ -->
+<section class="sec" id="certs">
+  <div class="wrap">
+    <p class="kicker"><span class="kicker__n">04</span><span data-i18n="certs.kicker">Certifications</span></p>
+    <h2 class="sec__h" data-i18n="certs.h">Certifications.</h2>
+    <ul class="certs" id="certs-list"></ul>
+  </div>
+</section>
+
+<!-- ============================ TALKS ============================ -->
+<section class="sec" id="talks">
+  <div class="wrap">
+    <p class="kicker"><span class="kicker__n">05</span><span data-i18n="talks.kicker">Talks &amp; interviews</span></p>
+    <h2 class="sec__h" data-i18n="talks.h">On stage and on the mic.</h2>
+    <p class="sec__sub" data-i18n="talks.sub">Talks, interviews and behind the scenes. Opens on YouTube.</p>
+    <ul class="talks" id="talks-list"></ul>
+  </div>
+</section>
+
+<!-- ============================ CONTACT ============================ -->
+<section class="sec sec--end" id="contact">
+  <div class="wrap">
+    <p class="kicker"><span class="kicker__n">06</span><span data-i18n="contact.kicker">Contact</span></p>
+    <h2 class="sec__h sec__h--big" data-i18n="contact.h">Let's talk.</h2>
+    <p class="sec__sub sec__sub--wide" data-i18n="contact.p">Self-taught security researcher since my teens. I like finding vulnerabilities and making web applications harder to break. Always open to a new challenge or a collaboration.</p>
+    <a class="mail" id="mail" href="mailto:me@arthurair.es">me@arthurair.es</a>
+    <ul class="social" id="social"></ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p>© <span id="year">2026</span> Arthur Aires. <span data-i18n="footer.rights">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<!-- Google Analytics (GA4). Pra desativar, apague este bloco inteiro. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YR51KQEVQH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-YR51KQEVQH');
+</script>
+
+<script src="/js/content.js"></script>
+<script src="/js/photos.js"></script>
+<script src="/js/app.js"></script>
+</body>
 </html>
